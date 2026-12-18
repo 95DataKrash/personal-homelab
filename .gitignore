@@ -1,0 +1,31 @@
+# VPN configurations
+*.ovpn
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Virtual machine images and disks
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.ova
+*.iso
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Captures and logs
+*.pcap
+*.pcapng
+*.log
