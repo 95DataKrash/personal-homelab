@@ -29,3 +29,7 @@ Thumbs.db
 *.pcap
 *.pcapng
 *.log
+
+# SSH private keys
+id_*
+!id_*.pub
