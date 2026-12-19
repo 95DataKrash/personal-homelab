@@ -20,7 +20,7 @@ From Kali or my host: `ssh <user>@192.168.56.101`.
 - After changing it, restart the service: `sudo systemctl restart ssh`.
 
 ## Security notes
-- none yet.
+- `sudo journalctl -u ssh` shows connection attempts. My Nmap scan left errors there (see [the scan note](../security/scan-ubuntu-server.md)).
 
 ## Problems I hit
 - none yet.

@@ -24,20 +24,20 @@ Nginx is a web server: it receives HTTP requests and sends back web pages.
 | Apply changes | `sudo systemctl reload nginx` |
 
 ## My website
-- Not built yet, see Ideas/Next steps.
+- A single front page titled "my-homelab".
 
 ## Security notes
-- none yet.
+- My scan showed the server header `nginx/1.28.3 (Ubuntu)`, which reveals the version and the OS. Every request, including Nmap's, is logged in `access.log` (see [the scan note](../security/scan-ubuntu-server.md)).
 
 ## Problems I hit
 - none yet.
 
 ## What I learned
-- nothing yet.
+- I can edit the front page with `sudo nano /var/www/html/index.html`.
 
 ## Ideas/Next steps
 - Try hiding the Nginx version number, checking whether a firewall is enabled (`sudo ufw status`), keeping the system updated.
-- Attack the server from Kali, then read the access log to see what my own scan looked like from the defender's side.
+- Look up the Nginx directive `server_tokens`.
 
 ## References
 - Nginx docs: https://nginx.org/en/docs/

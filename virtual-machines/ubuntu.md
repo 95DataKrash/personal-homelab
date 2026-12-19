@@ -32,9 +32,9 @@ Web server running Nginx where I practice web dev. It's also the target I attack
 
 ## Attack and Defense log
 
-| Date | Attack from Kali | What I found | How I fixed it |
+| Date dd/mm/yyyy | Attack from Kali | What I found | How I fixed it |
 |------|------------------|--------------|----------------|
-|  |  |  |  |
+| 18/12/2026 | Nmap scan (`nmap -sC -sV`) | Ports 22 (OpenSSH) and 80 (Nginx) open, versions visible | Not yet. See [details](../security/scan-ubuntu-server.md) |
 
 ## Problems I hit
 - none yet
@@ -43,7 +43,9 @@ Web server running Nginx where I practice web dev. It's also the target I attack
 - nothing yet
 
 ## Ideas/Next steps
-- Code a rudimentary website
+- Create a web file tree (multiple pages).
+- Re-scan all ports.
+- Harden SSH (see ssh.md).
 
 ## References
 - Ubuntu Server docs: https://ubuntu.com/server/docs
